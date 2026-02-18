@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE tv SYSTEM "xmltv.dtd">
+
+<tv generator-info-name="none" generator-info-url="none">
+
+  <channel id="Antena.3.es">
+    <display-name lang="es">Antena 3</display-name>
+    <icon src="https://programacion-tv.elpais.com/imagenes/canales/2.jpg" />
+    <url>http://www.elpais.com</url>
+  </channel>
+
+  <channel id="La.1.es">
+    <display-name lang="es">La 1</display-name>
+    <icon src="https://programacion-tv.elpais.com/imagenes/canales/1.jpg" />
+    <url>http://www.elpais.com</url>
+  </channel>
+
+  <channel id="La.2.es">
+    <display-name lang="es">La 2</display-name>
+    <icon src="https://programacion-tv.elpais.com/imagenes/canales/4.jpg" />
+    <url>http://www.elpais.com</url>
+  </channel>
+
+  <channel id="Clan.es">
+    <display-name lang="es">Clan</display-name>
+    <icon src="https://programacion-tv.elpais.com/imagenes/canales/505.jpg" />
+    <url>http://www.elpais.com</url>
+  </channel>
+
+  <channel id="AMC.es">
+    <display-name lang="es">AMC</display-name>
+    <icon src="https://programacion-tv.elpais.com/imagenes/canales/481.jpg" />
+    <url>http://www.elpais.com</url>
+  </channel>
+
+  <channel id="AXN.es">
+    <display-name lang="es">AXN</display-name>
+    <icon src="https://programacion-tv.elpais.com/imagenes/canales/63.jpg" />
+    <url>http://www.elpais.com</url>
+  </channel>
+
+  <channel id="Disney.Channel.es">
+    <display-name lang="es">Disney Channel</display-name>
+    <icon src="https://programacion-tv.elpais.com/imagenes/canales/175.jpg" />
+    <url>http://www.elpais.com</url>
+  </channel>
+
+  <programme start="20260218150000 +0100" stop="20260218160000 +0100" channel="Antena.3.es">
+    <title lang="es">Amar es para siempre</title>
+    <desc lang="es">Serie de sobremesa.</desc>
+    <category lang="es">Series</category>
+  </programme>
+
+  <programme start="20260218160000 +0100" stop="20260218180000 +0100" channel="La.1.es">
+    <title lang="es">La Moderna</title>
+    <desc lang="es">Drama de época.</desc>
+    <category lang="es">Series</category>
+  </programme>
+
+  <programme start="20260218173000 +0100" stop="20260218183000 +0100" channel="Clan.es">
+    <title lang="es">Peppa Pig</title>
+    <desc lang="es">Dibujos animados infantiles.</desc>
+    <icon src="https://programacion-tv.elpais.com/imagenes/programas/infantil.jpg" />
+    <category lang="es">Infantil</category>
+  </programme>
+
+  </tv>
